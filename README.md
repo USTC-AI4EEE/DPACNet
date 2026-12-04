@@ -1,4 +1,4 @@
-# DPACNet: Dual Physics-AI for Joint Wind Speed and Power Forecasting
+# DPACNet: A Dual Physics-AI for Joint Wind Speed and Power Forecasting
 
 This is the official repository for DPACNet.
 
